@@ -1,0 +1,64 @@
+name: Deploy Micromegas
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Assemble website
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          mkdir -p _site/renders
+          mkdir -p _site/images/candidates
+
+          cp index.html _site/
+          cp review.html _site/
+
+          cp "The Measure of Things Unseen.vtt" _site/
+
+          cp renders/micromegas-1280x720.mp4 \
+             _site/renders/
+
+          rsync -av \
+            --include='*/' \
+            --include='*.png' \
+            --exclude='*' \
+            images/candidates/ \
+            _site/images/candidates/
+
+          touch _site/.nojekyll
+
+          du -sh _site
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4

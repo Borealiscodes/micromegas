@@ -1,0 +1,15 @@
+# Rendering intermediates
+renders/cache/
+renders/*.tmp.mp4
+previews/
+
+# Generation logs
+*.log
+*.progress.json
+# Python intermediates
+__pycache__/
+*.pyc
+# Temporary source extraction
+planet-design-source.txt
+# Deployment staging
+_site/
