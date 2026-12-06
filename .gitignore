@@ -13,3 +13,13 @@ __pycache__/
 planet-design-source.txt
 # Deployment staging
 _site/
+
+# Local Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Intermediate files
+renders/cache/
+renders/*.tmp.mp4
+previews/

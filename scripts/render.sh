@@ -17,7 +17,7 @@ PRESET="${PRESET:-fast}"
 ZOOM="${ZOOM:-1.12}"
 
 CACHE="renders/cache/${WIDTH}x${HEIGHT}-${FPS}"
-OUTPUT="renders/micromegas-${WIDTH}x${HEIGHT}.mp4"
+OUTPUT="${OUTPUT:-renders/micromegas-${WIDTH}x${HEIGHT}.mp4}"
 
 mkdir -p "$CACHE"
 

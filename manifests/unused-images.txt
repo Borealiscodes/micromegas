@@ -1,0 +1,3 @@
+images/accepted/009-iron-hands/seed-281142358736688_00002_.png
+images/accepted/020-aqueduct/seed-258309908737872_00001_.png
+images/accepted/022-restored-landscape/seed-173373323670660_00001_.png
