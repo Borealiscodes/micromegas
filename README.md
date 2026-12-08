@@ -1,3 +1,36 @@
+# Micromegas — Research Fork: Deterministic AI, Provenance & Disability Justice
+
+> **Research Fork Maintainer:** Borealis Serenity Hedling (ORCID: [0009-0004-7968-5707](https://orcid.org))  
+> **Upstream Lineage:** Forked from [`standardgalactic/micromegas`](https://github.com) by **Flyxion**  
+> **Primary Research Subdirectory:** [`./Accessibility`](./Accessibility) *(Preprints, WCAG-AAA Specimens, Social-Model Linters & Explainers)*  
+> **Status Notice:** All software scripts in `./Accessibility` are **untested proof-of-concept prototypes** intended for epistemic inquiry, architectural demonstration, and good-faith accessibility uplift—not production deployment or moral arbitration.
+
+---
+
+## Executive Summary: Why This Research Fork Exists
+
+Expanding on Flyxion's inquiry into local cinematographic synthesis, temporal manifests, and artistic provenance, this research fork investigates a central cultural and technical fault line: **the false binary between "pure human art" and "generative AI slop," and the exclusionary barriers that binary erects for disabled and trauma-impacted creators.**
+
+### 1. The *NoSleep Podcast* Dilemma & Accessibility Uplift
+Using a December 8, 2026 outreach exchange regarding *The NoSleep Podcast*'s `"No-GEN-AI Policy"` as a real-world case study, the [`./Accessibility`](./Accessibility) archive documents two compounding failures in current anti-AI gatekeeping:
+* **Policy Exclusion of Cognitive Prosthetics:** Blanket bans against "AI"—enforced through moralizing rhetoric (*"soulless slop"*) and unreliable automated text detectors—conflate probabilistic prompt-generation with **deterministic, rule-based assistive tools**. For survivors of trauma and neurodivergent creators working in horror fiction, deterministic scaffolding serves as a vital **cognitive prosthetic and psychological buffer**, allowing them to maintain safe distance from distressing subject matter while retaining 100% human authorship.
+* **Visual & Chromatic Inaccessibility:** The podcast's red-on-black `"NO GEN AI"` prohibition emblem (`NoSleepantiAIspecimen.jpg`) suffers severe luminance collapse under protanopia (falling to a `1.54:1` contrast ratio) and mimics high-alert warning signage. In response, this fork prototypes a **deterministic, WCAG AAA-compliant replacement (`NSP-ACC-EMBLEM-v1.0`)**—*Human Authored • No Stochastic Prompts • Assistive Tools Welcome*—that preserves nocturnal horror aesthetics while guaranteeing universal legibility across all perceptual profiles.
+
+### 2. Generative AI vs. Deterministic AI (And the Berne Convention Category Error)
+Throughout the preprints in [`./Accessibility`](./Accessibility), we draw a strict architectural boundary between **stochastic synthesis** (probabilistic sampling prone to hallucination and silent mutation) and **deterministic systems** (fixed-point logic, explicit layer merges, and byte-identical reproducibility). We also critique the widespread **category error** of using narrow copyright registration thresholds as a litmus test for what constitutes "art," demonstrating that under Articles 2 and 6bis of the **Berne Convention**, human-authored architectural specifications and accessibility adaptations remain protected intellectual creations.
+
+### 3. The Irony of Built-In Ableism in Assistive AI Tooling
+Perhaps the sharpest finding documented in this fork is reflexive: **even when an AI assistant is asked to build disability-affirming tools, it reproduces the ableism embedded in its training data unless explicitly constrained.**
+* When generating our contrast audit script, the AI defaulted to labeling standard three-cone trichromacy as `"Normal Vision"` and framing alternative retinal configurations as `"deficiencies."`
+* When given a deterministic PNG rendering specification, the AI initially routed the request to a stochastic image generator—silently mutating transparent alpha channels into opaque dark fields.
+
+**The Core Lesson:** If disabled creators and researchers are to use AI systems as reliable cognitive prosthetics, **normative defaults and stochastic drift cannot be trusted to self-correct—they must be deterministically programmed out of the pipeline** through explicit photometric baselines, context-aware social-model linters (`social_model_lint.py`), and cryptographic provenance checks.
+
+➡️ **Explore the Full Preprints, Specimen Audits, and Prototype Code in [`./Accessibility`](./Accessibility)**
+
+---
+
+
 # Micromegas
 
 A local cinematographic production system developed around
