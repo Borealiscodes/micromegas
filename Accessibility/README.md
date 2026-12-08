@@ -54,6 +54,25 @@ python3 render_nsp_emblem.py
 python3 test_colorblind_contrast.py
 ```
 
+## Terminology & Accessibility Disclaimer: On the Use of "Normal Vision" as a Baseline Metric
+
+### 1. A Mathematical Baseline, Not a Value Judgment
+In `test_colorblind_contrast.py` and the accompanying contrast tables, the label **"Normal Vision" (Trichromacy)** is used strictly as a **photometric reference baseline**—representing the standard CIE 1931 three-cone (L, M, S) luminance weighting function used by the Web Content Accessibility Guidelines (WCAG 2.2) to calculate relative luminance ($L = 0.2126R + 0.7152G + 0.0722B$). 
+
+Using trichromacy as an optical anchor point does **not** imply that trichromatic vision is morally superior, aesthetically definitive, or the sole legitimate human perceptual experience, nor does it treat dichromatic or anomalous trichromatic vision as "abnormal" or excluded. Every human perceptual profile is valid; the metric exists solely to quantify how light wavelengths translate into contrast across different retinal photoreceptor configurations.
+
+### 2. Why Highlighting This Distinction Matters
+In disability studies, accessibility engineering, and trauma-informed design, **language shapes design assumptions**:
+* **Preventing Default Erasure:** Historically, treating one sensory profile as the unexamined "norm" led designers to build interfaces exclusively for that baseline—treating accessibility for low-vision or color-blind users as an optional afterthought rather than a core invariant.
+* **Aligning with the Social Model of Disability:** Under the social model of disability, exclusion does not stem from a person's retinal cone biology; it stems from **inaccessible design choices** (such as placing saturated `#E60000` red text on a `#000000` black background). Naming the baseline explicitly reminds engineers that a design only succeeds when it maintains legibility across *all* perceptual profiles simultaneously.
+
+### 3. Why the AI Used the Term "Normal"
+The appearance of the label `"Trichromacy (Normal)"` in the generated code and tables reflects **inherited technical vocabulary** in the AI's training data rather than an independent normative judgment:
+* In ophthalmology, colorimetry, and accessibility standards literature (including Viénot, Brettel, & Mollon, 1999; Machado et al., 2009; and W3C WCAG documentation), *"normal color vision"* or *"normal trichromacy"* is the entrenched clinical shorthand for the unshifted identity matrix (`[[1,0,0],[0,1,0],[0,0,1]]`).
+* Because large language models reproduce dominant conventions from scientific and software corpora unless explicitly steered toward neurodiversity- and disability-affirming terminology (such as **"Standard Trichromacy (Identity Baseline)"**), the model defaulted to legacy clinical phrasing. 
+* In future iterations of `test_colorblind_contrast.py`, contributors are encouraged to use **`Standard Trichromacy (CIE Identity Baseline)`** to keep the mathematical meaning exact while avoiding ableist connotations.
+
+
 ### Summary of Forensic Contrast Results (`test_colorblind_contrast.py`)
 
 | Emblem / Foreground-Background Pair | Normal Vision | Protanopia (Red-Blind) | Deuteranopia (Green-Blind) | WCAG 2.2 Status |
