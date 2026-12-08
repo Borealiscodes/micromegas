@@ -35,6 +35,10 @@ Beyond accessibility, this fork treats its own Git history as a living testbed f
 
 ➡️ **Explore the Lineage & Citation Provenance Preprints in [`./Provenance`](./Provenance)**
 
+### 5. Capstone Synthesis: Embodied Epistemology & Five-Dimensional Architecture ([`Attempted-Capstone-Synthesis.md`](./Attempted-Capstone-Synthesis.md))
+Bringing together [`./Accessibility`](./Accessibility), [`./Accessibility/Explainers`](./Accessibility/Explainers), and [`./Provenance`](./Provenance), [`Attempted-Capstone-Synthesis.md`](./Attempted-Capstone-Synthesis.md) maps the entire research fork across five interlocking dimensions—**computational, ontological, epistemic, ethical, and pedagogical**—using the December 8, 2026 outreach to *The NoSleep Podcast* as an embodied experimental substrate rather than an abstract critique.
+
+➡️ **Read the Full Synthesis in [`Attempted-Capstone-Synthesis.md`](./Attempted-Capstone-Synthesis.md)**
 
 ---
 
