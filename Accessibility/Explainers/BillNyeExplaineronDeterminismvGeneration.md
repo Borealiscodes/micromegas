@@ -1,6 +1,6 @@
 # 🔬⚡ Science Rules! (And So Does Accessibility): How Math, Light, and Deterministic Code Make Horror Art Inclusive
 
-*An Educational Field Guide to Deterministic Rendering, Color-Blindness Math, Cognitive Anchors, and the Berne Convention*
+*An Educational Field Guide to Deterministic Rendering, Photometric Contrast Math, Cognitive Anchors, and the Berne Convention*
 
 ---
 
@@ -8,9 +8,9 @@
 
 Picture this: You love spooky stories—the kind you listen to in the dark with headphones on. Now picture trying to read a warning sign in that dark room, except the sign is painted **bright red on pitch black**. 
 
-For millions of people whose eyes process red and green light differently, that bright red lettering doesn't pop—it **vanishes into muddy dark brown**! And if you're a disabled writer or trauma survivor trying to submit a spooky story of your own, you might run into a second invisible wall: a blanket **"NO AI"** rule that treats assistive software—like speech-to-text, line stabilizers, or structured cognitive anchors—the exact same way it treats unguided, mass-produced "AI slop."
+For millions of people whose retinas process red and green wavelengths differently, that bright red lettering doesn't pop—it **vanishes into muddy dark brown**! And if you're a disabled writer or trauma survivor trying to submit a spooky story of your own, you might run into a second invisible wall: a blanket **"NO AI"** rule that treats assistive software—like speech-to-text, line stabilizers, or structured cognitive anchors—the exact same way it treats unguided, mass-produced "AI slop."
 
-Today, we're doing a full science-and-engineering breakdown of how we solved *both* problems using **deterministic geometry**, **human-eye physics**, and **international copyright law**!
+Today, we're doing a full science-and-engineering breakdown of how we solved *both* problems using **deterministic geometry**, **human-eye optics**, **social-model engineering**, and **international copyright law**!
 
 ---
 
@@ -27,27 +27,29 @@ First, let's clear up a massive mix-up in how computers make pictures and words.
 
 ## Experiment #2: The Physics of Light & Why Red-on-Black Disappears!
 
-Why did the original red-and-black *"NO GEN AI"* badge fail our accessibility audit? **It comes down to the biology of cone cells in the human retina!**
+Why did the original red-and-black *"NO GEN AI"* badge fail our accessibility audit? **It comes down to the biology of cone cells in the human retina—and how designers choose colors!**
 
 Inside the back of your eye, specialized photoreceptor cells called **cones** detect light:
-1. **L-cones** detect **Long** wavelengths (Red light).
-2. **M-cones** detect **Medium** wavelengths (Green light).
-3. **S-cones** detect **Short** wavelengths (Blue light).
+1. **L-cones** respond primarily to **Long** wavelengths (Red light).
+2. **M-cones** respond primarily to **Medium** wavelengths (Green light).
+3. **S-cones** respond primarily to **Short** wavelengths (Blue light).
 
-When someone has **Protanopia** (red-blindness), their L-cones aren't sending red-light signals to the brain. Pure red (`#E60000`) emits almost zero green or blue light—so to a protanopic eye, `#E60000` has almost **no brightness (relative luminance)** at all!
+When someone has **Protanopia** (an L-cone spectral shift), pure red (`#E60000`) emits almost zero medium or short wavelengths—so to a protanopic eye, `#E60000` has almost **no brightness (relative luminance)** at all! Under the **Social Model of Disability**, the barrier isn't the viewer's retina—it's the **low-luminance design choice** of putting `#E60000` on `#000000`.
 
-### Let's Check the Lab Results (`test_colorblind_contrast.py`)!
+### Let's Check the Lab Results (`test_colorblind_contrast.py` `v1.1.0`)!
 
-In our zero-dependency Python test script, we used **3×3 LMS linear-light transformation matrices**—real optical math developed by vision scientists—to simulate how different human eyes perceive the exact same hex colors. Then we calculated the **WCAG 2.2 Contrast Ratio** (where `1:1` is completely invisible and `7.0:1` is the gold-standard **WCAG AAA** benchmark for crisp legibility):
+In our zero-dependency Python test script, we used **3×3 LMS linear-light projection matrices**—real optical math developed by vision scientists—to model how different human perceptual profiles experience the exact same hex colors. Then we calculated the **WCAG 2.2 Contrast Ratio** (where `1:1` is completely invisible and `7.0:1` is the gold-standard **WCAG AAA** benchmark for crisp legibility):
 
-| Color Combination | Normal Vision | Protanopia (Red-Blind) | Deuteranopia (Green-Blind) | Lab Verdict |
+| Color Combination | CIE Trichromatic Basis | Protanopic Projection | Deuteranopic Projection | Lab Verdict |
 | :--- | :--- | :--- | :--- | :--- |
 | **Original:** Red (`#E60000`) on Black (`#000000`) | `4.27:1` *(Fail)* | **`1.54:1` *(Collapsed!)*** | `3.31:1` *(Fail)* | **Invisible warning sign!** |
 | **New Seal:** Spectral Gold (`#F2C94C`) on Obsidian (`#0B0D12`) | `12.66:1` *(AAA)* | `11.75:1` *(AAA)* | `11.53:1` *(AAA)* | **Crystal clear!** |
 | **New Seal:** Moonlight Bone (`#F4F1EA`) on Obsidian (`#0B0D12`) | `17.52:1` *(AAA)* | `17.34:1` *(AAA)* | `17.27:1` *(AAA)* | **Ultra-high contrast!** |
 | **New Seal:** Mist Teal (`#88C9BF`) on Obsidian (`#0B0D12`) | `10.91:1` *(AAA)* | `10.52:1` *(AAA)* | `10.22:1` *(AAA)* | **Spooky & legible!** |
 
-**Look at those numbers!** By swapping alarm-sign red for **Spectral Gold** and **Mist Teal** (which stimulate *both* M-cones and S-cones), we kept the eerie, candlelit horror vibe while boosting color-blind contrast from a barely readable **`1.54:1`** all the way up to **`11.75:1`**! Plus, we added **four cardinal orientation diamonds** (North, South, East, West) so low-vision readers have structural anchors even without seeing color.
+> **Lab Note on Language (`social_model_lint.py` `v2.0`):** Earlier drafts of our table labeled the first column `"Normal Vision"`—legacy clinical shorthand inherited from ophthalmology textbooks. We refactored it to **`CIE Trichromatic Basis`** because three-cone vision is simply a mathematical coordinate anchor, not a "norm" that makes other human eyes "abnormal"!
+
+**Look at those numbers!** By swapping alarm-sign red for **Spectral Gold** and **Mist Teal** (which stimulate *both* M-cones and S-cones), we kept the eerie, candlelit horror vibe while boosting protanopic contrast from a barely readable **`1.54:1`** all the way up to **`11.75:1`**! Plus, we added **four cardinal orientation diamonds** (North, South, East, West) and screen-reader `<title>`/`<desc>` tags so low-vision and blind users have structural and semantic anchors too.
 
 ---
 
@@ -63,22 +65,22 @@ For survivors of trauma or creators with neurodivergence, **deterministic AI too
 
 ---
 
-## Experiment #4: The Copyright Category Error & The Berne Convention
+## Experiment #4: The Copyright Category Error, Git Lineage & The Berne Convention
 
-Finally, let's bust a huge legal myth! Many people assume that if a computer helped render an image or structure a document, it's automatically "not art" because a copyright office might reject a raw text-to-image prompt.
+Finally, let's bust two huge myths about authorship and provenance!
 
-**That's what philosophers call a Category Error!**
-1. **Copyright Law $\neq$ Art Definition:** Copyright is a set of commercial rules about who gets to make copies—not a scientific instrument that measures human soul or creativity.
-2. **The Berne Convention Protects Human Creation:** Under **Article 2** and **Article 6bis** of the international **Berne Convention** (mapped in `Berne-Provenance-Toolkit`), copyright attaches *automatically* the moment a human fixes original intellectual choices—like an architectural rendering specification, a color-blind-safe palette, or a structured narrative—into a tangible form. And your **Moral Rights** (Attribution and Integrity) protect your work from being silently mutated or stripped of credit!
+1. **Copyright Law $\neq$ Art Definition (The Category Error):** Many people assume that if a computer helped render an image or structure a document, it's automatically "not art" because a copyright office might reject a raw text-to-image prompt. That's a **category error**! Copyright is a set of commercial rules about copying—not a scientific instrument that measures human soul. Under **Article 2** and **Article 6bis** of the international **Berne Convention** (mapped in `Berne-Provenance-Toolkit`), copyright attaches *automatically* the moment a human fixes original intellectual choices—like an architectural rendering specification or a color-blind-safe palette—into tangible form.
+2. **Preserving Multi-Generational Lineage (`./Provenance`):** Real computational art stands on the shoulders of open-source engineers—from container builders (`AbdBarho`) and temporal synthesis architects (`Flyxion`) to accessibility researchers (`Hedling`). Keeping transparent `CONTRIBUTORS.md` ledgers, `SHA-256` receipts, and scoped YAML metadata (even deleting a reductive root `CITATION.cff` that flattened credit) protects every contributor's moral right to accurate attribution!
 
 ---
 
 ## Wrap-Up: Consider the Following!
 
-When we combine **transparent engineering**, **human-eye science**, and **disability-inclusive policy**, we don't have to choose between protecting human artists and welcoming disabled creators. 
+When we combine **transparent engineering**, **human-eye science**, **social-model humility**, and **disability-inclusive policy**, we don't have to choose between protecting human artists and welcoming disabled creators. 
 
 * **Deterministic code** (`render_nsp_emblem.py`) proves human authorship with math.
-* **Forensic testing** (`test_colorblind_contrast.py`) proves accessibility with optics.
+* **Forensic testing** (`test_colorblind_contrast.py` `v1.1.0`) proves universal legibility with optics.
+* **Context-aware guardrails** (`social_model_lint.py` `v2.0`) keep normative defaults from sneaking back into our tools.
 * **Nuanced policy** (*"No Stochastic Prompts • Assistive Tools Welcome"*) keeps the campfire open for *every* human mind!
 
 *Now you know—and knowing is half the engineering! Science rules!* 🌍🔭✨
