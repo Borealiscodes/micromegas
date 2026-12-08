@@ -1,10 +1,10 @@
 ---
 title: "Prosocial Translation Is Not Sanitization: Neurodivergent Communication Agency, Trauma-Informed Advocacy, and the Courage of Progressive Correspondence"
 author: "Borealis Serenity Hedling"
-orcid: "https://orcid.org"
+orcid: "https://orcid.org/0009-0004-7968-5707"
 date: "2026-12-08"
 license: "CC-BY-4.0"
-repository: "https://github.com"
+repository: "https://github.com/Borealiscodes/micromegas"
 keywords:
   - neurodivergent communication
   - double empathy problem
