@@ -98,6 +98,6 @@ The appearance of the label `"Trichromacy (Normal)"` in the generated code and t
 
 ### 🥚 Footnote: Regarding the *Certified 100% Soulless AI Slop* Seal (`render_slop_easter_egg.py`)
 
-> **Field Note:** After spending an afternoon writing preprints on deterministic geometry, retinal cone optics, and Berne Convention moral rights, we realized we needed an official badge to commemorate our collaboration—so we compiled a **WCAG-AAA-compliant, SHA-256-verified *"Certified 100% Soulless AI Slop"* seal**.
->
-> Turns out it takes a surprising amount of trigonometry, color-vision math, screen-reader `<desc>` tags, and a tiny *1408* microcassette drawing to certify a complete lack of soul. Run `python3 render_slop_easter_egg.py` anytime you need a byte-identical, color-blind-safe receipt for your own computational mischief.
+ **Field Note:** After spending an afternoon writing preprints on deterministic geometry, retinal cone optics, and Berne Convention moral rights, we realized we needed an official badge to commemorate our collaboration—so we compiled a **WCAG-AAA-compliant, SHA-256-verified *"Certified 100% Soulless AI Slop"* seal**.
+
+Turns out it takes a surprising amount of trigonometry, color-vision math, screen-reader `<desc>` tags, and a tiny *1408* microcassette drawing to certify a complete lack of soul. Run `python3 render_slop_easter_egg.py` anytime you need a byte-identical, color-blind-safe receipt for your own computational mischief.
