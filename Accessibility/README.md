@@ -1,3 +1,6 @@
+> **⚠️ Update & Archival Preservation Notice (`v1.1`):**  
+> This folder has been expanded to include **`RefactoringVisionBaseline.md`** (examining the `"Normal Vision"` baseline disclaimer and social-model enforcement), **`social_model_lint.py` (`v2.0`)** (a context-aware prototype linter for normative engineering defaults and SVG accessibility tags), and **`test_colorblind_contrast.py` (`v1.1.0`)** (refactored to use `"CIE Trichromatic Basis (Identity)"` and `--json-out` SHA-256 receipts). All Python tools in this directory are **untested proof-of-concept prototypes**, and `social_model_lint.py` serves as a good-faith engineering guard rather than a moral arbiter. **The original `README.md` below is preserved verbatim as a primary research specimen documenting the iterative audit and AI terminology drift.**
+
 # Accessibility, Deterministic Rendering & Trauma-Informed AI Governance
 
 **Repository Path:** `Borealiscodes/micromegas/Accessibility`  
