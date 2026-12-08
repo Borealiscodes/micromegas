@@ -28,6 +28,14 @@ Perhaps the sharpest finding documented in this fork is reflexive: **even when a
 
 ➡️ **Explore the Full Preprints, Specimen Audits, and Prototype Code in [`./Accessibility`](./Accessibility)**
 
+### 4. Multi-Generational Lineage & Citation Schema Integrity ([`./Provenance`](./Provenance))
+Beyond accessibility, this fork treats its own Git history as a living testbed for **epistemic custody and attribution integrity** under Article 6bis of the Berne Convention. The [`./Provenance`](./Provenance) directory examines:
+* **Three-Tier Code Genealogy (`CONTRIBUTORS.md`):** Tracing human stewardship from foundational containerization (`AbdBarho/stable-diffusion-webui-docker`, 2022–2024), through temporal orchestration (`standardgalactic/micromegas` & *Steel Sky* by Flyxion), to this 2026 governance fork—preserving unreconciled commit telemetry rather than manufacturing artificial consensus.
+* **Why `CITATION.cff` Was Intentionally Omitted:** Demonstrating why forcing a single root-level `CITATION.cff` onto a multi-generational fork risks flattening distinct layers of authorship or misattributing upstream work, and why scoped YAML frontmatter, `CONTRIBUTORS.md`, and deterministic SHA-256 receipts provide higher-integrity attribution.
+
+➡️ **Explore the Lineage & Citation Provenance Preprints in [`./Provenance`](./Provenance)**
+
+
 ---
 
 
