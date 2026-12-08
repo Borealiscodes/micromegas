@@ -47,9 +47,9 @@ Archiving the second stage of the December 8, 2026 outreach to *The NoSleep Podc
 
 
 ---
+# Research  Substrate 
 
-
-# Micromegas
+# Original Readme and Work Micromegas
 
 A local cinematographic production system developed around
 Stable Diffusion, ComfyUI, Bash, Python and FFmpeg.
