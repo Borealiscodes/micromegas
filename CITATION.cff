@@ -1,35 +1,22 @@
 cff-version: 1.2.0
-title: "Micromegas (Accessibility & Deterministic AI Research Fork): Cognitive Anchors, WCAG-AAA Emblem Rendering, and Social-Model Auditing"
-message: "If you use these preprints, deterministic rendering blueprints, or accessibility prototype scripts in your research or creative workflows, please cite this repository using the metadata below."
+title: "Micromegas (Accessibility & Deterministic AI Research Fork)"
+message: "If you use these preprints, deterministic rendering blueprints, or accessibility prototype scripts, please cite this repository."
 type: software
 authors:
   - family-names: Hedling
     given-names: Borealis Serenity
-    orcid: "https://orcid.org/0009-0004-7968-5707"
-    affiliation: "Independent Researcher, Dublin, Ireland"
-repository-code: "https://github.com"
+    orcid: "https://orcid.org"
+repository-code: "https://github.com/Borealiscodes/micromegas"
 url: "https://github.com/Borealiscodes/micromegas"
-abstract: >-
-  An interdisciplinary research fork expanding on Flyxion's Micromegas to examine
-  the boundaries between stochastic generative AI and deterministic assistive
-  systems. Contains preprints on trauma-informed cognitive distance in horror
-  fiction, disability law (Accessible Canada Act, UK Equality Act 2010, UNCRPD),
-  Berne Convention originality and moral rights (Articles 2 and 6bis), and
-  zero-dependency Python prototypes for deterministic WCAG-AAA SVG compilation
-  (render_nsp_emblem.py, render_slop_easter_egg.py), LMS spectral contrast
-  auditing (test_colorblind_contrast.py), and context-aware social-model
-  terminology linting (social_model_lint.py).
+license: MIT
+version: 1.1.0
+date-released: "2026-12-08"
 keywords:
   - deterministic AI
   - accessibility
-  - WCAG 2.2
-  - social model of disability
-  - color vision deficiency
-  - Berne Convention
-  - trauma-informed design
-  - cognitive prosthetics
   - provenance
-  - horror fiction
+  - Berne Convention
+  - social model of disability
 license:
   - MIT
   - CC-BY-4.0
