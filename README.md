@@ -40,6 +40,12 @@ Bringing together [`./Accessibility`](./Accessibility), [`./Accessibility/Explai
 
 ➡️ **Read the Full Synthesis in [`Attempted-Capstone-Synthesis.md`](./Attempted-Capstone-Synthesis.md)**
 
+### 6. Progressive Multimodal Advocacy & Neurodivergent Communication Agency ([`./Followup`](./Followup))
+Archiving the second stage of the December 8, 2026 outreach to *The NoSleep Podcast* alongside a companion theoretical preprint, [`./Followup`](./Followup) examines the ethics and emotional labor of **progressive multimodal correspondence**—demonstrating why pairing raw, unvarnished neurodivergent directness with AI-assisted prosocial translation, visual prototypes (`NSP-ACC-EMBLEM-v1.0`), and unmediated personal framing (*"AI helps people who face trauma communicate"*) represents communicative sovereignty rather than self-sanitization.
+
+➡️ **Explore the Follow-Up Correspondence & Preprint in [`./Followup`](./Followup)**
+
+
 ---
 
 
