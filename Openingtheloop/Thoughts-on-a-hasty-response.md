@@ -1,10 +1,10 @@
 ---
 title: "Hasty Reading, Ecological Irony, and Witness Literature: A Humble Examination of AI-Assisted Survival Testimony"
 author: "Borealis Serenity Hedling (with AI Structural Analysis)"
-orcid: "https://orcid.org"
+orcid: "https://orcid.org/0009-0004-7968-5707"
 date: "2026-12-09"
 license: "CC-BY-4.0"
-repository: "https://github.com"
+repository: "https://github.com/Borealiscodes/micromegas"
 keywords:
   - witness literature
   - lifecycle assessment
