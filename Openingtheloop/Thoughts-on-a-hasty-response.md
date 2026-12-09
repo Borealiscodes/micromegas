@@ -31,7 +31,7 @@ When independent editors receive an email challenging a core policy, it is human
 
 However, reading their December 8, 2026 reply (7:30 PM) alongside the actual correspondence and repositories sent to them reveals the unmistakable signature of a **very scant review**—one where broad cultural talking points about commercial chatbots stood in for a careful look at what was actually being proposed:
 
-| Claim in Editorial Reply (Dec 8, 2026, 7:30 PM) | What Was Actually Sent / Published by the Author | Nature of the Overshoot |
+| Claim in Editorial Reply (Dec 8, 2026, 7:30 PM) | What Was Actually Sent / Publicly available work Published by the Author | Nature of the Overshoot |
 | :--- | :--- | :--- |
 | *"AI is a plagiarism machine, no matter who uses it... AI writes for you, and that is plagiarism."* | Author explicitly distinguished **deterministic AI** from generative scraping, and used assistive tools to articulate firsthand testimony of torture and refoulement threats in *Hedling v. Johnson* (`1:26-cv-0057-UNA`) and *Survival as Dharma*. | Overlooks the difference between scraping someone else's fiction and structuring one's own lived witness testimony. |
 | *"A machine that destroys the environment..."* | Author published *Lifecycle Assessment of AI Accelerators (2025–2035)* (`10.5281/zenodo.23246401`), modeling HBM semiconductor fabrication emissions ($E(t) \sim t^k$) to advance low-footprint, offline ARM64 edge tools (`ndh-mimeograph-engine`). | Lectures a GPU lifecycle researcher on climate harm while missing their work fighting datacenter bloat. |
